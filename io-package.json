@@ -145,6 +145,7 @@
     "readme": "https://github.com/iobroker-community-adapters/ioBroker.doorbird/blob/master/README.md",
     "loglevel": "info",
     "mode": "daemon",
+    "declareUsedResources": true,
     "type": "iot-systems",
     "compact": true,
     "connectionType": "local",
