@@ -12,6 +12,7 @@ const dgram = require('node:dgram');
 const Axios = require('axios').default;
 Axios.defaults.timeout = 5000;
 const http = require('node:http');
+const { registerUsedResource } = require('./lib/usedResources');
 const udpserver = dgram.createSocket('udp4');
 
 const InterimSolutionForDeletionOfDuplicates = false;
@@ -114,6 +115,10 @@ class Doorbird extends utils.Adapter {
                     this.log.debug(
                         `Server started on port ${this.config.adapterport || 8100} with IP ${this.config.adapterAddress}`,
                     );
+                    registerUsedResource(this, 'tcpPort', {
+                        port: this.config.adapterport || 8081,
+                        bind: this.config.adapterAddress,
+                    }).catch(() => {});
                 });
             } catch (e) {
                 this.log.warn(`There was an Error starting the HTTP Server! (${e})`);
