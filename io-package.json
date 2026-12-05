@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "doorbird",
-    "version": "3.1.0",
+    "version": "3.2.0",
     "news": {
+      "3.2.0": {
+        "en": "The used port is reported to js-controller 8, which warns when a port is used twice\nAdapter requires node.js >= 22.19.0 now",
+        "de": "Der benutzte Port wird an js-controller 8 gemeldet, der warnt, wenn ein Port doppelt benutzt wird\nDer Adapter benötigt jetzt node.js >= 22.19.0",
+        "ru": "Используемый порт сообщается js-controller 8, который предупреждает, если порт используется дважды\nТеперь адаптеру требуется node.js >= 22.19.0",
+        "pt": "A porta usada é comunicada ao js-controller 8, que avisa quando uma porta é usada duas vezes\nO adaptador agora requer node.js >= 22.19.0",
+        "nl": "De gebruikte poort wordt gerapporteerd aan js-controller 8, die waarschuwt wanneer een poort twee keer wordt gebruikt\nVoor de adapter is nu node.js >= 22.19.0 nodig",
+        "fr": "Le port utilisé est signalé à js-controller 8, qui avertit lorsqu'un port est utilisé deux fois\nL'adaptateur nécessite désormais node.js >= 22.19.0",
+        "it": "La porta usata viene segnalata a js-controller 8, che avvisa quando una porta viene usata due volte\nL'adattatore ora richiede node.js >= 22.19.0",
+        "es": "El puerto utilizado se envía al js-controller 8, que avisa cuando un puerto se usa dos veces\nEl adaptador ahora necesita node.js >= 22.19.0",
+        "pl": "Używany port jest zgłaszany do js-controller 8, który ostrzega, gdy port jest używany dwukrotnie\nAdapter wymaga teraz node.js >= 22.19.0",
+        "uk": "Використовуваний порт повідомляється js-controller 8, який попереджає, коли порт використовується двічі\nТепер адаптеру потрібен node.js >= 22.19.0",
+        "zh-cn": "已使用的端口会报告给 js-controller 8，当一个端口被重复使用时它会发出警告\n适配器现在需要 node.js >= 22.19.0"
+      },
       "3.1.0": {
         "en": "**CI/CD**: Migrated to ESLint 9 with @iobroker/eslint-config standard configuration\nAdapter requires admin >= 7.7.22 now\nAdapter requires js-controller >= 6.0.11 now",
         "de": "**CI/CD*: auf ESLint 9 mit @iobroker/eslint-config Standardkonfiguration migriert\nAdapter benötigt admin >= 7.7.22 jetzt\nAdapter benötigt jetzt js-controller >= 6.0.11",
@@ -80,19 +93,6 @@
         "pl": "aktualizacji zależności",
         "uk": "оновлення залежності",
         "zh-cn": "更新依赖关系"
-      },
-      "1.4.1": {
-        "en": "Creation of favorites and schedules only once after starting the adapter and successfully connecting to DoorBird. (Another step to solve \"Maximum call stack size exceeded\" problem.)",
-        "de": "Erstellung von Favoriten und Zeitplänen nur einmal nach dem Start des Adapters und erfolgreicher Verbindung zur DoorBird. (Ein weiterer Schritt, um \"Maximum Call Stack Größe überschritten\" Problem zu lösen.)",
-        "ru": "Создание фаворитов и графиков только один раз после запуска адаптера и успешного подключения к DoorBird. (Еще один шаг к решению проблемы \"Максимальный размер стека вызовов превысил\")",
-        "pt": "Criação de favoritos e horários só uma vez depois de iniciar o adaptador e se conectar com sucesso ao DoorBird. (Outra etapa para resolver o problema \"Tamanho máximo da pilha de chamada excedeu\".)",
-        "nl": "Creatie van favorieten en schema's slechts één keer na het starten van de adapter en het succesvol verbinden met DoorBird. (Een andere stap om \"Maximale aanroep stack grootte overschreden\" probleem op te lossen.)",
-        "fr": "Création des favoris et des horaires seulement une fois après le démarrage de l'adaptateur et la connexion réussie à DoorBird. (Une autre étape pour résoudre le problème « Taille maximale de la pile d'appel dépassée ».)",
-        "it": "Creazione di preferiti e programmi solo una volta dopo l'avvio dell'adattatore e la connessione con successo a DoorBird. (Un altro passo per risolvere il problema \"Maximum call stack size superato\".)",
-        "es": "Creación de favoritos y horarios sólo una vez después de iniciar el adaptador y conectarse con éxito a DoorBird. (Otro paso para resolver \"El tamaño de la pila de llamadas Maxum superó\" problema.)",
-        "pl": "Tworzenie ulubionych i harmonogramów tylko raz po uruchomieniu adaptera i pomyślnym połączeniu z DoorBird. (Kolejny krok do rozwiązania \"Maksymalny rozmiar stosu wywołania przekroczony\" problem.)",
-        "uk": "Створення фаворитів і графіків тільки після запуску адаптера і вдало підключених до DoorBird. (Іншим кроком для вирішення проблеми «Максимум виклику, розмір яких перевищує».)",
-        "zh-cn": "在启动适配器并成功连接到DoorBird后,只创建一次最爱和时间表. (另一步骤解决\"最大调用堆栈大小超过\"问题"
       }
     },
     "titleLang": {

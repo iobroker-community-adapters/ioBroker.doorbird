@@ -1,4 +1,9 @@
 # Older changes
+## 1.6.0 (2024-07-02)
+
+- (mcm1957) Adapter requires node.js >= 18 and Admin >=6 now
+- (mcm1957) Dependencies have been updated
+
 ## 1.5.0 (2024-03-01)
 
 - (Schmakus) update dependencies
