@@ -96,6 +96,7 @@ onFile('doorbird.0', 'TakeSnapshot_1.jpg', true, (id, fileName, size, fileData, 
 -->
 ### **WORK IN PROGRESS**
 - (Bluefox) Added missing roles for info.firmware, info.build and info.type
+- (Bluefox) Added missing dependency axios and removed unused package http
 
 ### 3.2.0 (2026-12-05)
 - (@GermanBluefox) The used port is reported to js-controller 8, which warns when a port is used twice
