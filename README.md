@@ -95,6 +95,7 @@ onFile('doorbird.0', 'TakeSnapshot_1.jpg', true, (id, fileName, size, fileData, 
     ### **WORK IN PROGRESS**
 -->
 ### **WORK IN PROGRESS**
+- (copilot) Adapter requires node.js >= 22.22.2 now
 - (Bluefox) Added missing roles for info.firmware, info.build and info.type
 
 ### 3.2.0 (2026-12-05)
